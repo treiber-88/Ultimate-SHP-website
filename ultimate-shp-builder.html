@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultimate SHP Builder — Apraxxin Games &amp; Mods</title>
+<meta name="description" content="Ultimate SHP: a free builder for Command &amp; Conquer SHP sprites and UI bits with all five classic palettes.">
+<meta name="theme-color" content="#0b0404">
+<meta property="og:title" content="Ultimate SHP Builder — Apraxxin Games &amp; Mods">
+<meta property="og:description" content="Ultimate SHP: a free builder for Command &amp; Conquer SHP sprites and UI bits with all five classic palettes.">
+<meta property="og:image" content="assets/img/forge/logo-hot.webp">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/Cinzel-Black.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/css/apraxxin.css">
+<link rel="stylesheet" href="ultimate-shp-builder.css">
+<script src="assets/js/forge.js" defer></script>
+<script src="assets/js/gallery.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="forge mini" href="index.html"><img class="cold" src="assets/img/forge/logo-cold.webp" width="2064" height="512" alt="Apraxxin Games &amp; Mods — home"><img class="hot" src="assets/img/forge/logo-hot.webp" width="2064" height="512" alt="" aria-hidden="true"></a>
+    <nav class="topnav" aria-label="Projects">
+      <a href="openwestwood.html">OpenWESTWOOD</a>
+      <a href="charred-earth.html">Charred Earth</a>
+      <a href="napoleonic-wars.html">Napoleonic Wars</a>
+      <a href="tiberian-sun.html">Tiberian Sun</a>
+      <a href="ultimate-tanks.html">Ultimate Tanks</a>
+      <a href="ultimate-shp-builder.html" aria-current="page">Ultimate SHP</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero wrap">
+  <h1 class="sr-only">Ultimate SHP</h1>
+  <span class="forge title"><img class="cold" src="assets/img/forge/ultimate-shp-cold.webp" width="1868" height="201" alt="Ultimate SHP"><img class="hot" src="assets/img/forge/ultimate-shp-hot.webp" width="1868" height="201" alt="" aria-hidden="true"></span>
+  <p class="subtitle">SHP &amp; UI bit builder</p>
+  <div class="badges"><span class="chip">Modding Tool</span><span class="chip">Windows</span><span class="chip">Python</span></div>
+  <p class="lead">Make, open and edit Command &amp; Conquer SHP sprites and UI bits for Tiberian Dawn, Red Alert, Tiberian Sun, Red Alert 2 and Yuri&rsquo;s Revenge.</p>
+  <p class="made-by">Built with Claude in VS Code. It&rsquo;s AI-created, but it can do a lot and is easy to use.</p>
+  <div class="actions"><a class="btn" href="https://www.moddb.com/mods/openra-tiberian-sun/downloads/ultimate-shp-shp-builder" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Download</a><a class="btn ghost" href="#how-to">How to use</a></div>
+</section>
+<hr class="rule">
+<section class="block wrap" id="download">
+<h2>Download</h2>
+<div class="download-panel">
+  <a class="btn big" href="https://www.moddb.com/mods/openra-tiberian-sun/downloads/ultimate-shp-shp-builder" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Download Ultimate SHP</a>
+  <p class="note">The button opens the Ultimate SHP download page on ModDB. Download the archive, extract it, and run <code>CnC SHP Builder.bat</code>. <code>Instructions.txt</code> explains how to use it.</p>
+  <div class="prereq">
+    <p class="prereq-title">Needed to run Ultimate SHP</p>
+    <a class="btn ghost" href="https://www.python.org/downloads/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Python</a>
+    <a class="btn ghost" href="https://pypi.org/project/pillow/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>Pillow</a>
+  </div>
+</div>
+</section>
+<hr class="rule">
+<section class="block wrap" id="capabilities">
+<h2>Capabilities</h2>
+<ul class="feature-list">
+  <li>Pixel and frame copying.</li>
+  <li>Opens existing SHP files.</li>
+  <li>Makes new SHP files from scratch.</li>
+  <li>Two panes: open one SHP in each, and drag part or all of either one into the other.</li>
+  <li>Opens and edits UI bits (faction flags, loading screens and so on).</li>
+  <li>All five palettes: Tiberian Dawn, Red Alert 1, Tiberian Sun, Red Alert 2 and Yuri&rsquo;s Revenge.</li>
+  <li>Copying takes only real pixels, never empty space.</li>
+  <li>Automatic centering.</li>
+</ul>
+</section>
+<hr class="rule">
+<section class="block wrap" id="how-to">
+<h2>How to Use</h2>
+<div class="howto">
+  <div class="step"><span class="num">01</span><h3>New SHP</h3><p>Go to <b>File &rarr; New SHP</b>. Say what you are building and give the dimensions, and you&rsquo;re set.</p></div>
+  <div class="step"><span class="num">02</span><h3>Open an SHP</h3><p>Go to <b>File &rarr; Open SHP</b>.</p></div>
+  <div class="step"><span class="num">03</span><h3>Palettes</h3><p>Click the box that shows <b>Tiberian Dawn</b> to switch between Tiberian Dawn, Red Alert 1, Tiberian Sun, Red Alert 2 and Yuri&rsquo;s Revenge.</p></div>
+  <div class="step"><span class="num">04</span><h3>Tools</h3><p><kbd>P</kbd> paint &middot; <kbd>E</kbd> erase &middot; <kbd>I</kbd> pick a colour by clicking it &middot; <kbd>S</kbd> select.</p></div>
+  <div class="step"><span class="num">05</span><h3>Copy &amp; move</h3><p>Select an area with the select tool, then press <kbd>Ctrl</kbd>+<kbd>C</kbd> and <kbd>Ctrl</kbd>+<kbd>V</kbd> to copy and paste it, or drag it to move it.</p></div>
+  <div class="step"><span class="num">06</span><h3>Rotate &amp; flip</h3><p>Under <b>Edit</b>, choose a rotate or flip option. This feature is still limited.</p></div>
+  <div class="step"><span class="num">07</span><h3>Spin the image</h3><p>Select all of it and nudge it to show the move handle. Drag the small orange handle in a circle, then press <kbd>Enter</kbd> to stamp it.</p></div>
+  <div class="step"><span class="num">08</span><h3>UI bits</h3><p>Go to <b>Tools &rarr; UI bit creator</b>. It works like the SHP creator, without palettes or facings. To find where a UI bit sits on the sheet (needed for an OpenRA mod&rsquo;s YAML), select it with the select tool and it shows the position.</p></div>
+  <div class="step"><span class="num">09</span><h3>Center</h3><p>Click <b>Center</b> to center the frame&rsquo;s contents.</p></div>
+  <div class="step"><span class="num">10</span><h3>Color Replace</h3><p>Click <b>Color Replace</b>, then add each colour to replace and the colour to put in its place. Apply it to every frame or just the selected one.</p></div>
+  <div class="step"><span class="num">11</span><h3>Two panes</h3><p>Open an SHP in a new pane, copy from it, and drag the copy into the other pane. This feature is newer and not yet fully tested.</p></div>
+</div>
+</section>
+<hr class="rule">
+<section class="block wrap" id="made-with">
+<h2>Made with Ultimate SHP</h2>
+<div class="shp-gallery">
+  <figure><a href="gallery/v2.5.png"><img src="gallery/v2.5.png" width="259" height="221" loading="lazy" alt="V-2.5 launcher from OpenRA: The Charred Earth."></a><figcaption>V-2.5 launcher from OpenRA: The Charred Earth.</figcaption></figure>
+  <figure><a href="gallery/factions (2).png"><img src="gallery/factions (2).png" width="168" height="179" loading="lazy" alt="New faction flags made in the UI bit creator."></a><figcaption>New faction flags made in the UI bit creator.</figcaption></figure>
+  <figure><a href="gallery/anthrasitegen.png"><img src="gallery/anthrasitegen.png" width="197" height="136" loading="lazy" alt="Anthrasite generator from Anthras Horizon, built on the RA2 Soviet power plant from OpenRA Cameo."></a><figcaption>Anthrasite generator from Anthras Horizon, built on the RA2 Soviet power plant from OpenRA Cameo.</figcaption></figure>
+  <figure><a href="gallery/sarconibarr.png"><img src="gallery/sarconibarr.png" width="128" height="147" loading="lazy" alt="Sarconi barracks from Anthras Horizon, built on the Yuri barracks from OpenRA Cameo."></a><figcaption>Sarconi barracks from Anthras Horizon, built on the Yuri barracks from OpenRA Cameo.</figcaption></figure>
+</div>
+<p class="center-note">Pixel art is shown enlarged; click an image for the original file.</p>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="openwestwood.html">OpenWESTWOOD</a>
+      <a href="charred-earth.html">Charred Earth</a>
+      <a href="napoleonic-wars.html">Napoleonic Wars</a>
+      <a href="tiberian-sun.html">Tiberian Sun</a>
+      <a href="ultimate-tanks.html">Ultimate Tanks</a>
+      <a href="ultimate-shp-builder.html">Ultimate SHP</a>
+      <a href="https://www.moddb.com/company/apraxxin-games" target="_blank" rel="noopener">ModDB</a>
+      <a href="https://www.youtube.com/@JamesDrzycimski" target="_blank" rel="noopener">YouTube</a>
+    </nav>
+    <p>&copy; 2026 Apraxxin Games &amp; Mods. Unofficial fan projects. Command &amp; Conquer, Red Alert, Tiberian Sun, Dune and related names belong to Electronic Arts; OpenRA is developed by the OpenRA team.</p>
+  </div>
+</footer>
+</body>
+</html>
