@@ -15,6 +15,8 @@ Static site, deployed to S3 by `.github/workflows/deploy.yml` on every push to `
 | `tiberian-sun.html` | OpenRA: Tiberian Sun Apraxxin Edition |
 | `ultimate-tanks.html` | Ultimate Tanks |
 | `ultimate-shp-builder.html` + `ultimate-shp-builder.css` | Ultimate SHP builder (current page) |
+| `websites.html` | Websites (links to the sites below) |
+| `sites/sdg-harrisburg/` | SDG Harrisburg church website redesign (text copied unchanged from sdgharrisburg.com; contact form opens the visitor's email program) |
 | `ultimate-shp.html`, `styles.css`, `gallery.html`, `styles2.css`, `script.js`, `Pictures/`, `gallery/` | Original Ultimate SHP site, kept unchanged |
 
 ## Assets
